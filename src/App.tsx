@@ -9,14 +9,9 @@ function App() {
       </div>
 
       <div className="card2">
-        <p>
-          Ultimamente estou desenvolvendo uma
-          rede social <a href="https://google.com" target="_blank" rel="noopener noreferrer">Tentan</a> simples com React, TypeScript, Astro e Vite. Do zero e
-          sozinho — bem, eu uso IA, mas para debugs e partes chatas do
-          desenvolvimento. Codar, UI e UX, funcionalidades, gestão do banco de
-          dados e versionamento do código-fonte: isso tudo eu direciono por
-          conta própria (óbvio, né?).
-        </p>
+        <h2>
+          <a href="https://tentan.pages.dev" target="_blank" rel="noopener noreferrer">Tentan</a>: Uma rede social simples que estou desenvolvendo, estou usando React, TypeScript, Vite e o Astrys (design-system da META).
+        </h2>
       </div>
     </section>
   );
