@@ -10,7 +10,7 @@ function App() {
 
       <div className="card2">
         <h2>
-          <a href="https://tentan.pages.dev" target="_blank" rel="noopener noreferrer">Tentan</a>: Uma rede social simples que estou desenvolvendo, estou usando React, TypeScript, Vite e o Astrys (design-system da META).
+          <a href="https://tentan.pages.dev" target="_blank" rel="noopener noreferrer">Tentan</a>: Uma rede social simples que estou desenvolvendo, estou usando React, TypeScrip e Vite.
         </h2>
       </div>
     </section>
